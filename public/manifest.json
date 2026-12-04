@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "المكتبة الصورية — أرشيف التصوير الرقمي",
+  "short_name": "المكتبة",
+  "description": "منصة أرشيف ومكتبة تصوير رقمي مؤسسية باللغة العربية لعرض وتوثيق الصور الفوتوغرافية والألبومات بدقة عالية وبيانات EXIF الكاملة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1117",
+  "theme_color": "#064E3B",
+  "categories": ["photography", "photo", "education", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
